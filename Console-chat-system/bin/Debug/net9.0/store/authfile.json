@@ -1,0 +1,20 @@
+[
+  {
+    "UserId": "38c81f11-cf15-46a5-b2b0-1122de19247b",
+    "FullName": "Ibenne Johhn",
+    "Email": "ibennejohn3@gmail.com",
+    "PhoneNumber": "08152189903",
+    "UserName": "Chidozie222",
+    "Password": "111",
+    "CreatedAt": "2026-01-03T04:23:03.1684475Z"
+  },
+  {
+    "UserId": "03bab323-db5e-4365-a682-134047cd1268",
+    "FullName": "Sam Victor",
+    "Email": "sam@gmail.com",
+    "PhoneNumber": "0812548392",
+    "UserName": "sam@@@",
+    "Password": "111",
+    "CreatedAt": "2026-01-05T07:57:29.3169376Z"
+  }
+]

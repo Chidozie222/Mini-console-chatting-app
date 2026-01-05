@@ -1,0 +1,19 @@
+﻿for Register:
+1. start
+2. select register
+3. input user information
+4. pagination of all user
+5. select create chat
+6. input user id to chat with
+7. start chat
+8. end
+
+logic flow for display all user:
+1. start
+2. if all user is greater 5
+ a. start a loop
+  - Display the first 5
+  - click next to display the next 5
+  - click previous to display the previous 5
+ b. display the all the 5
+3. end  
